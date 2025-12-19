@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.31105.61
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "akasztofa", "akasztofa\akasztofa.vcxproj", "{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Debug|x64.ActiveCfg = Debug|x64
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Debug|x64.Build.0 = Debug|x64
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Debug|x86.ActiveCfg = Debug|Win32
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Debug|x86.Build.0 = Debug|Win32
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Release|x64.ActiveCfg = Release|x64
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Release|x64.Build.0 = Release|x64
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Release|x86.ActiveCfg = Release|Win32
+		{86A4A267-A27A-4278-A8DB-CA958C6F1E5F}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D6D59AF3-F535-4A02-818F-2E8C7EC264BA}
+	EndGlobalSection
+EndGlobal
